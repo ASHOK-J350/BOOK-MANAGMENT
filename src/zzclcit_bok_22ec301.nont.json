@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZZCLCIT_BOK_22EC301",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZZCLCIT_BOK_22EC301",
+  "sapObjectType": "ZZCLCIT_BOK_22EC301",
+  "rootNode": true
+}

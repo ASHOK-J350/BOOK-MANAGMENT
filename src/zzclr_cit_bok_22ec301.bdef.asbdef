@@ -1,0 +1,52 @@
+managed implementation in class ZZCLBP_R_CIT_BOK_22EC301 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZZCLR_CIT_BOK_22EC301 alias ZzclrCitBok22ec301
+persistent table ZCIT_BOK_22EC301
+extensible
+draft table ZZCLCT_BK_22C3_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   BookID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   BookID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZCIT_BOK_22EC301 corresponding extensible
+  {
+    BookID = BOOK_ID;
+    Title = TITLE;
+    Author = AUTHOR;
+    Publisher = PUBLISHER;
+    PublishedYear = PUBLISHED_YEAR;
+    Category = CATEGORY;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

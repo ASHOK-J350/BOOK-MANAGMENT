@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZZCLC_CIT_BOK_22EC301'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZZCLC_CIT_BOK_22EC301'
+  }
+}
+define service ZZCLUI_CIT_BOK_22EC301_O4 provider contracts odata_v4_ui {
+  expose ZZCLC_CIT_BOK_22EC301;
+}
